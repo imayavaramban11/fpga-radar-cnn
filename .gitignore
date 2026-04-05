@@ -1,0 +1,30 @@
+# Large dataset files (too big for GitHub)
+data/
+
+# Simulation outputs
+*.vcd
+*.vvp
+*.wdb
+*.log
+
+# Compiled/build artifacts
+*.o
+*.exe
+
+# Archives
+*.zip
+
+# Vivado project files
+*.jou
+*.str
+*.bit
+*.ltx
+.Xil/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+Thumbs.db
+.DS_Store

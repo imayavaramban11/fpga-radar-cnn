@@ -1,0 +1,22 @@
+{
+  "conv1": {
+    "acc_shift": 3,
+    "bias_shift": 2
+  },
+  "conv2": {
+    "acc_shift": 8,
+    "bias_shift": 1
+  },
+  "conv3": {
+    "acc_shift": 9,
+    "bias_shift": 2
+  },
+  "fc1": {
+    "acc_shift": 8,
+    "bias_shift": 3
+  },
+  "fc2": {
+    "acc_shift": 3,
+    "bias_shift": 5
+  }
+}

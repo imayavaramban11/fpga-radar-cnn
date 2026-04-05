@@ -1,0 +1,123 @@
+{
+  "scale_factors": {
+    "conv1_weight_scale": 182.56185526907893,
+    "conv1_bias_scale": 521.8539762344934,
+    "conv2_weight_scale": 147.31532727452742,
+    "conv2_bias_scale": 1008.9668512747952,
+    "conv3_weight_scale": 196.82422089916446,
+    "conv3_bias_scale": 907.7203205703876,
+    "fc1_weight_scale": 199.13339635575863,
+    "fc1_bias_scale": 789.8480832424043,
+    "fc2_weight_scale": 301.1048271097253,
+    "fc2_bias_scale": 557.3966257946563
+  },
+  "layer_stats": {
+    "conv1": {
+      "weight_shape": [
+        8,
+        1,
+        3,
+        3
+      ],
+      "weight_scale": 182.56185526907893,
+      "weight_qmin": -109,
+      "weight_qmax": 127,
+      "weight_orig_min": -0.5970638990402222,
+      "weight_orig_max": 0.6956546306610107,
+      "bias_shape": [
+        8
+      ],
+      "bias_scale": 521.8539762344934,
+      "bias_qmin": -72,
+      "bias_qmax": 127,
+      "bias_orig_min": -0.13714110851287842,
+      "bias_orig_max": 0.24336309731006622
+    },
+    "conv2": {
+      "weight_shape": [
+        16,
+        8,
+        3,
+        3
+      ],
+      "weight_scale": 147.31532727452742,
+      "weight_qmin": -127,
+      "weight_qmax": 112,
+      "weight_orig_min": -0.8620963096618652,
+      "weight_orig_max": 0.7599402070045471,
+      "bias_shape": [
+        16
+      ],
+      "bias_scale": 1008.9668512747952,
+      "bias_qmin": -127,
+      "bias_qmax": 86,
+      "bias_orig_min": -0.12587133049964905,
+      "bias_orig_max": 0.08520928770303726
+    },
+    "conv3": {
+      "weight_shape": [
+        16,
+        16,
+        3,
+        3
+      ],
+      "weight_scale": 196.82422089916446,
+      "weight_qmin": -127,
+      "weight_qmax": 126,
+      "weight_orig_min": -0.6452457904815674,
+      "weight_orig_max": 0.6378718614578247,
+      "bias_shape": [
+        16
+      ],
+      "bias_scale": 907.7203205703876,
+      "bias_qmin": -127,
+      "bias_qmax": 70,
+      "bias_orig_min": -0.13991093635559082,
+      "bias_orig_max": 0.07766615599393845
+    },
+    "fc1": {
+      "weight_shape": [
+        32,
+        256
+      ],
+      "weight_scale": 199.13339635575863,
+      "weight_qmin": -127,
+      "weight_qmax": 77,
+      "weight_orig_min": -0.6377634406089783,
+      "weight_orig_max": 0.38831591606140137,
+      "bias_shape": [
+        32
+      ],
+      "bias_scale": 789.8480832424043,
+      "bias_qmin": -67,
+      "bias_qmax": 127,
+      "bias_orig_min": -0.08532366901636124,
+      "bias_orig_max": 0.16079041361808777
+    },
+    "fc2": {
+      "weight_shape": [
+        2,
+        32
+      ],
+      "weight_scale": 301.1048271097253,
+      "weight_qmin": -127,
+      "weight_qmax": 97,
+      "weight_orig_min": -0.4217800199985504,
+      "weight_orig_max": 0.3232441544532776,
+      "bias_shape": [
+        2
+      ],
+      "bias_scale": 557.3966257946563,
+      "bias_qmin": -127,
+      "bias_qmax": 23,
+      "bias_orig_min": -0.2278449386358261,
+      "bias_orig_max": 0.041478805243968964
+    }
+  },
+  "quant_config": {
+    "bits": 8,
+    "frac_bits": 4,
+    "method": "symmetric_per_layer",
+    "format": "Q4.4 (signed 8-bit)"
+  }
+}
